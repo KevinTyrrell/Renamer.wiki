@@ -8,7 +8,7 @@
 
 ## Description
 
-The format operator enables control over how filenames are renamed. By default without `--format` being invoked, an implicit format of `$d`is used. `$d` is a required format specifier which signifies where the numerical pattern should be placed in the output filenames. This leads to plain integer filenames such as `2.png`, `05.mkv`, etc. The *format* operator can customize the output filenames by controlling what goes *around* the `$d` format specifier. Optionally, strings can be captured from filenames through a regex statement parameter and used in the output filename.
+The format operator enables control over how filenames are renamed. By default without `--format` being invoked, an implicit format of `"$d"`is used. `$d` is a required format specifier which signifies where the numerical pattern should be placed in the output filenames. This leads to plain integer filenames such as `2.png`, `05.mkv`, etc. The *format* operator can customize the output filenames by controlling what goes *around* the `$d` format specifier. Optionally, strings can be captured from filenames through a regex statement parameter and used in the output filename.
 
 ## Usage
 
