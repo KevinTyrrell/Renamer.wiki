@@ -1,6 +1,6 @@
 #  Format Operator
 
-Output format containing '$d' format specifier for the numerical pattern"
+##### Contents
 
 - [Description](#description)
 - [Usage](#usage)
